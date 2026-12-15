@@ -1,0 +1,27 @@
+<section class="exemplo-pedido" aria-label="Simulação de pedido com IBS e CBS em 2027">
+  <div class="quantidade-pedido">
+    <strong>R$ 100,00 de base por caixa</strong>
+    <label hidden>Quantidade
+      <select>
+        <option value="9">9 caixas</option>
+        <option value="10" selected>10 caixas</option>
+        <option value="11">11 caixas</option>
+      </select>
+    </label>
+  </div>
+  <table>
+    <thead>
+      <tr><th scope="col">Composição</th><th scope="col">Valor</th></tr>
+    </thead>
+    <tbody>
+      <tr><th scope="row">Base tributável</th><td data-valor="base">R$ 1.000,00</td></tr>
+      <tr><th scope="row">IBS estadual (0,05%)</th><td data-valor="estado">R$ 0,50</td></tr>
+      <tr><th scope="row">IBS municipal (0,05%)</th><td data-valor="municipio">R$ 0,50</td></tr>
+      <tr><th scope="row">CBS (10,4%)</th><td data-valor="cbs">R$ 104,00</td></tr>
+    </tbody>
+    <tfoot aria-live="polite" aria-atomic="true">
+      <tr><th scope="row">Total com os novos impostos</th><td data-valor="total">R$ 1.105,00</td></tr>
+      <tr><th scope="row">2 parcelas iguais de</th><td data-valor="parcela">R$ 552,50</td></tr>
+    </tfoot>
+  </table>
+</section>

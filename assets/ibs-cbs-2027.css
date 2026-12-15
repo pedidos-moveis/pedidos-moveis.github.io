@@ -1,0 +1,149 @@
+/* Este guia usa o layout post e a paleta da biblioteca do blog. */
+.post {
+  --roxo: #5c378c;
+  --lilas: #f4effa;
+  --linha: #e3deec;
+  color: #242132;
+}
+
+.post-title {
+  font-weight: 700;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+
+.post-content {
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+
+.post-content :is(h2, h3) {
+  line-height: 1.2;
+  letter-spacing: -.025em;
+  font-weight: 650;
+  text-wrap: balance;
+  break-after: avoid;
+}
+
+.post-content h2 { margin-top: 1.25em; clear: both; }
+.post-content h3 { margin-top: 1.1em; font-size: 1.35em; }
+.post-content a { color: var(--roxo); text-decoration: underline; text-underline-offset: 3px; }
+.post-content a:hover { color: #342052; }
+.post-content li + li { margin-top: .55em; }
+.post-content img { border-radius: 12px; height: auto; }
+.post-content figure { margin: 24px 0; break-inside: avoid; }
+.post-content figcaption { margin-top: 8px; color: #625c70; line-height: 1.45; }
+
+.etapas-fiscais {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  list-style: none;
+  margin: 1em 0;
+  padding: 20px 0;
+  background: var(--lilas);
+  border-radius: 12px;
+  counter-reset: etapa;
+  break-inside: avoid;
+}
+
+.etapas-fiscais li {
+  counter-increment: etapa;
+  padding: 0 18px;
+  font-size: .93em;
+  line-height: 1.5;
+}
+
+.etapas-fiscais li + li { margin: 0; border-left: 1px solid #d7cbe9; }
+.etapas-fiscais strong { display: block; color: var(--roxo); font-size: 1.15em; margin-bottom: 8px; }
+.etapas-fiscais strong::before {
+  content: counter(etapa);
+  display: inline-block;
+  width: 1.7em;
+  line-height: 1.7;
+  text-align: center;
+  margin-right: .5em;
+  border-radius: 50%;
+  background: var(--roxo);
+  color: white;
+  font-size: .85em;
+}
+
+.post-content table {
+  color: inherit;
+  line-height: 1.45;
+  font-size: .95em;
+  font-variant-numeric: tabular-nums;
+  break-inside: avoid;
+}
+
+.post-content :is(th, td) { border-color: var(--linha); }
+.post-content thead th { background: var(--roxo); color: white; }
+.comparativo-tributos tbody td:first-child { font-weight: 600; }
+.comparativo-tributos tbody td:last-child { background: var(--lilas); }
+
+.exemplo-pedido {
+  margin: 24px 0;
+  border: 1px solid var(--linha);
+  border-radius: 12px;
+  overflow: hidden;
+  break-inside: avoid;
+}
+
+.quantidade-pedido {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 14px;
+  color: var(--roxo);
+  background: var(--lilas);
+}
+
+.quantidade-pedido select {
+  font: inherit;
+  background: white;
+  color: inherit;
+  border: 1px solid var(--roxo);
+  padding: 8px;
+  margin-left: .3em;
+  min-height: 44px;
+  border-radius: 6px;
+}
+
+.exemplo-pedido table { margin: 0; border: 0; }
+.exemplo-pedido :is(th, td) { border: none; text-align: left; }
+.exemplo-pedido tr > :last-child { text-align: right; white-space: nowrap; }
+.exemplo-pedido tbody th { background: transparent; font-weight: 400; }
+.exemplo-pedido tfoot :is(th, td) { background: var(--lilas); font-weight: 650; color: var(--roxo); }
+.aviso-fiscal { background: #fff5e9; padding: 16px 20px; border-left: 4px solid #e88128; }
+
+.telas-pedidos { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.telas-pedidos img, .tela-alerta img { box-sizing: border-box; border: 1px solid var(--linha); }
+.telas-pedidos figcaption { grid-column: 1 / -1; margin-top: 0; }
+.post-content .tela-alerta { float: right; width: 44%; margin: .4em 0 1em 1.4em; }
+.checklist-comercial li::marker { color: var(--roxo); font-weight: 700; }
+.perguntas-tributos details { border-bottom: 1px solid var(--linha); }
+.perguntas-tributos summary { padding: .8em 0; color: var(--roxo); cursor: pointer; font-weight: 600; }
+.post-content .cta-demonstracao {
+  display: inline-block;
+  border-radius: 8px;
+  padding: 12px 20px;
+  background: var(--roxo);
+  color: white;
+  font-weight: 600;
+  text-decoration: none;
+}
+.post-content .cta-demonstracao:hover { color: white; background: #402563; }
+.post-content :focus-visible { outline: 3px solid var(--roxo); outline-offset: 4px; }
+
+@media (max-width: 620px) {
+  .etapas-fiscais, .telas-pedidos { grid-template-columns: 1fr; }
+  .etapas-fiscais li + li { margin-top: 16px; border: 0; }
+  .post-content .tela-alerta { float: none; width: min(100%, 350px); margin: 20px auto; }
+  .post-content table { font-size: .88em; }
+  .post-content :is(th, td) { padding: 9px 7px; }
+  .comparativo-tributos th:first-child { width: 25%; }
+  .comparativo-tributos th:nth-child(2) { width: 30%; }
+  .comparativo-tributos { hyphens: auto; }
+}
