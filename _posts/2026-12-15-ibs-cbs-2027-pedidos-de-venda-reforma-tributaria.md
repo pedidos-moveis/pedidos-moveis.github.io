@@ -2,6 +2,7 @@
 layout: post-faq
 title: "IBS e CBS em 2027: o que muda nos pedidos de venda e como o Pedidos Móveis já está preparado"
 date: 2026-12-15 17:25:00 -0300
+last_modified_at: 2026-12-26 15:28:00 -0300
 meta_title: "IBS e CBS nos pedidos de venda em 2027 | Pedidos Móveis"
 description: "Veja como calcular IBS e CBS nos pedidos de venda em 2027, conferir preços e parcelas no Pedidos Móveis e preparar a integração com o ERP."
 author:
@@ -22,11 +23,11 @@ seo:
   type: Article
 faq:
   - question: "IBS e CBS serão obrigatórios em 2027?"
-    answer: "Sim, para as operações tributadas do regime regular, a cobrança efetiva começa em 1º de janeiro de 2027. Simples Nacional e MEI têm regras próprias."
+    answer: "A cobrança efetiva de IBS e CBS começa em 1º de março de 2027 para as operações tributadas do regime regular. Até 28 de fevereiro, o destaque nos documentos fiscais exigidos continua em caráter de teste. Simples Nacional e MEI têm regras próprias."
   - question: "Quais serão as alíquotas de IBS e CBS em 2027?"
     answer: "Na regra geral, a CBS será de 10,4% e o IBS de 0,1%, sendo 0,05% estadual e 0,05% municipal. Há exceções conforme o produto e a operação."
   - question: "Empresas do Simples Nacional precisam calcular IBS e CBS?"
-    answer: "No Simples tradicional, a apuração segue as regras do próprio regime, com recolhimento no DAS. No híbrido, a empresa apura IBS e CBS separadamente, pelo regime regular."
+    answer: "Quem permanece no Simples Nacional sem optar pelo regime regular de IBS e CBS está dispensado do destaque até 28 de fevereiro de 2027. A obrigação de destaque começa em 1º de março. No Simples híbrido, a empresa segue o regime regular para esses dois tributos."
   - question: "Os preços dos produtos vão aumentar?"
     answer: "Não há reajuste automático de 10,5%. A CBS substitui o PIS e a Cofins. Custos, créditos, outros tributos e margem influenciam o preço de cada produto."
   - question: "É possível calcular IBS e CBS em pedidos offline?"
@@ -37,9 +38,11 @@ faq:
     answer: "Sim. Nas contas habilitadas, o aplicativo calcula IBS e CBS por item e mostra os valores no resumo e no PDF. Valide os parâmetros com o contador e teste a integração com o ERP."
 ---
 
-No balcão da loja, a compradora pede dez caixas de mercadoria e abre a agenda de pagamentos. “Tenho R$ 550 por parcela. Em duas vezes, dá para levar as dez?” O representante abre o pedido no celular para conferir os produtos, os impostos e o valor de cada parcela.
+**Atualizado em {{ page.last_modified_at | date: "%d/%m/%Y" }}.** A cobrança efetiva de IBS e CBS nas operações tributadas do regime regular foi adiada para **1º de março de 2027**. Até 28 de fevereiro, o destaque nos documentos fiscais exigidos continua em caráter de teste. Veja [como o adiamento afeta os pedidos em aberto]({% post_url 2026-12-24-adiamento-reforma-tributaria-pedidos-de-venda %}).
 
-A cobrança efetiva dos novos tributos começa em **1º de janeiro de 2027** para as empresas do regime regular. Calcular **IBS e CBS nos pedidos de venda** permite ao representante explicar o preço e ajustar a quantidade ao orçamento da loja durante a visita.
+Imagine uma visita em março de 2027. No balcão da loja, a compradora pede dez caixas de mercadoria e abre a agenda de pagamentos. “Tenho R$ 550 por parcela. Em duas vezes, dá para levar as dez?” O representante abre o pedido no celular para conferir os produtos, os impostos e o valor de cada parcela.
+
+Calcular **IBS e CBS nos pedidos de venda** permite ao representante explicar o preço e ajustar a quantidade ao orçamento da loja durante a visita.
 
 <figure>
   <img src="{{ page.thumbnail | relative_url }}" alt="{{ page.image_alt | escape }}" width="1730" height="909" fetchpriority="high">
@@ -47,7 +50,7 @@ A cobrança efetiva dos novos tributos começa em **1º de janeiro de 2027** par
 
 ## O que são IBS e CBS?
 
-A **CBS** é a Contribuição sobre Bens e Serviços. É federal e substitui o PIS e a Cofins em 2027. O **IBS** é o Imposto sobre Bens e Serviços, compartilhado por estados, municípios e Distrito Federal. Ele vai substituir gradualmente o ICMS e o ISS.
+A **CBS** é a Contribuição sobre Bens e Serviços. É federal e substitui o PIS e a Cofins a partir de março de 2027. O **IBS** é o Imposto sobre Bens e Serviços, compartilhado por estados, municípios e Distrito Federal. Ele vai substituir gradualmente o ICMS e o ISS.
 
 Ambos incidem sobre o consumo. Duas mercadorias com o mesmo preço de tabela podem ter impostos diferentes se a legislação conceder redução para uma delas.
 
@@ -61,24 +64,28 @@ Ambos incidem sobre o consumo. Duas mercadorias com o mesmo preço de tabela pod
 
 O PDF do pedido registra o acordo comercial. Ele não substitui a nota fiscal nem comprova o recolhimento.
 
-## O que muda em 1º de janeiro de 2027?
+## O que muda entre janeiro e março de 2027?
 
-Veja a comparação para uma venda sujeita às alíquotas gerais do regime regular, conforme os [artigos 343 a 348 da Lei Complementar nº 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm).
+A partir de **1º de janeiro de 2027**, as empresas obrigadas a destacar IBS e CBS devem informar as alíquotas de 2027, com os redutores aplicáveis à operação. Até **28 de fevereiro**, esses valores servem para testar a emissão, sem incidência ou recolhimento de IBS e CBS. O destaque de teste, por si só, não aumenta o valor das parcelas do cliente. [Comunicado conjunto da Receita Federal e do Comitê Gestor do IBS](https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/comite-gestor-do-IBS-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria)
 
-| Regra | 2026 | 2027 |
+Veja como fica uma venda sujeita às alíquotas gerais do regime regular em 2027.
+
+| Regra | Janeiro e fevereiro | De março a dezembro |
 | --- | --- | --- |
-| Fase | Testes | Cobrança efetiva |
-| CBS | 0,9% | **10,4%** |
-| IBS | 0,1% estadual | **0,05%** estadual e **0,05%** municipal |
+| IBS e CBS | Destaque em teste | Cobrança efetiva |
+| CBS | 10,4% | **10,4%** |
+| IBS | 0,1% | **0,05%** estadual e **0,05%** municipal |
 | PIS e Cofins | Em vigor | Substituídos pela CBS |
 | ICMS e ISS | Em vigor | Seguem em vigor |
 {: .comparativo-tributos }
 
-Em 2026, a dispensa de recolhimento depende do cumprimento das obrigações acessórias, como informar os tributos nos documentos fiscais exigidos. As alíquotas de teste não se aplicam às operações dos optantes pelo Simples Nacional.
+Em 2026, as alíquotas de teste do regime regular são de 0,9% para a CBS e de 0,1% para o IBS estadual. A dispensa de recolhimento depende do cumprimento das obrigações acessórias, como informar os tributos nos documentos fiscais exigidos. Essas alíquotas de teste não se aplicam às operações dos optantes pelo Simples Nacional.
+
+Para conferir a transição, consulte os [artigos 343 a 348 da Lei Complementar nº 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm) e a [nota da Procuradoria-Geral da Fazenda Nacional sobre o novo calendário](https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2026/dezembro/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo).
 
 Por que aparecem dois percentuais para a CBS? Em dezembro de 2026, o Senado [aprovou a alíquota de referência](https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027) de **10,5%**, fixada pela [Resolução nº 61/2026](https://legis.senado.leg.br/norma/44612226/publicacao/44616287). A redução transitória de 0,1 ponto percentual leva a alíquota-padrão da CBS a **10,4%** em 2027. Com o IBS de 0,1%, os dois tributos somam 10,5% na regra geral.
 
-Há outras [mudanças previstas para 2027](https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-3/), como a redução do IPI a zero para a maioria dos produtos. De 2029 a 2032, o IBS ganha espaço à medida que o ICMS e o ISS diminuem. A [transição para o novo modelo](https://www.gov.br/fazenda/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria/perguntas-e-respostas/) se completa em 2033.
+As regras de IPI vigentes em 2026 continuam até 28 de fevereiro de 2027. De 2029 a 2032, o IBS ganha espaço à medida que o ICMS e o ISS diminuem. A [transição para o novo modelo](https://www.gov.br/fazenda/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria/perguntas-e-respostas/) se completa em 2033.
 
 ## Quais empresas precisam se adaptar?
 
@@ -86,13 +93,13 @@ Para o representante comercial que atende várias indústrias, vale conferir o r
 
 - **Lucro Real.** Em regra, a empresa segue o regime regular de IBS e CBS. A gestão deve revisar preços de compra, créditos e margem por produto.
 - **Lucro Presumido.** Também segue, em regra, o regime regular. Os percentuais de presunção usados no Imposto de Renda não determinam as alíquotas sobre a venda.
-- **Simples Nacional tradicional.** A empresa recolhe os tributos pelo Documento de Arrecadação do Simples Nacional (DAS). Confira as informações fiscais exigidas para a venda antes de configurar o pedido.
+- **Simples Nacional tradicional.** A empresa recolhe os tributos pelo Documento de Arrecadação do Simples Nacional (DAS). Para quem não optou pelo regime regular de IBS e CBS, o destaque passa a ser obrigatório em 1º de março de 2027, conforme o [cronograma da Receita Federal](https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma).
 - **Simples Nacional híbrido.** A empresa permanece no Simples para os demais tributos e opta pela apuração regular de IBS e CBS, fora do DAS. A [Receita Federal explica como funciona essa opção](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/simples-nacional-2027-entenda-os-novos-prazos-e-faca-sua-escolha-com-consciencia-e-tranquilidade/).
 - **MEI.** O microempreendedor individual mantém o tratamento próprio, com recolhimento mensal fixo pelo DAS.
 
 ## Como ficam os valores dos pedidos de venda?
 
-Na loja, as dez caixas somam **R$ 1.000,00 de base tributável**. Neste exemplo, usamos as alíquotas gerais de 2027 e deixamos de fora frete, descontos, outros impostos e juros.
+Na loja, as dez caixas somam **R$ 1.000,00 de base tributável**. A simulação considera uma venda do regime regular a partir de **1º de março de 2027**, com as alíquotas gerais e sem frete, descontos, outros impostos ou juros.
 
 O cálculo é feito “por fora”, pois IBS e CBS não integram a própria base. Compare os valores mudando a quantidade de caixas.
 
@@ -167,7 +174,7 @@ Depois de conferir os cadastros, use **Atualizar IBS/CBS** para recalcular os im
 
 Na conferência com o faturamento, consulte também a [Nota Técnica NF-e 2026.008 sobre o valor líquido dos produtos](https://www.nfe.fazenda.gov.br/PORTAL/exibirArquivo.aspx?AspxAutoDetectCookieSupport=1&amp;conteudo=rOcNQUi7Alw%3D). O Pedidos Móveis apoia a negociação. A contabilidade orienta a aplicação das regras e o sistema de emissão fiscal gera a nota.
 
-Uma boa forma de testar se o sistema de vendas está preparado para a Reforma Tributária é retomar um orçamento de dezembro. Antes de confirmá-lo em janeiro, confira as regras aplicáveis com a contabilidade e compare o novo total com o valor oferecido ao comprador.
+Uma boa forma de testar o sistema é retomar um orçamento de fevereiro com fornecimento previsto para março. Confirme com a contabilidade qual regra se aplica à operação e compare o total no aplicativo e no ERP com o valor oferecido ao comprador.
 
 ## Perguntas frequentes sobre IBS e CBS em 2027
 
@@ -180,8 +187,8 @@ Uma boa forma de testar se o sistema de vendas está preparado para a Reforma Tr
   {% endfor %}
 </div>
 
-## Prepare sua operação comercial para janeiro
+## Prepare sua operação comercial para 1º de março de 2027
 
-[Conheça o Pedidos Móveis](https://pedidosmoveis.com.br/) e veja como usar um aplicativo de pedidos com IBS e CBS na sua operação em 2027. Informe qual ERP você usa e traga um pedido com dois produtos, um desconto e pagamento parcelado para simular a venda do início ao fim.
+[Conheça o Pedidos Móveis](https://pedidosmoveis.com.br/) e veja como usar um aplicativo de pedidos com IBS e CBS na sua operação em 2027. Informe qual ERP você usa e traga um pedido com dois produtos, um desconto e pagamento parcelado para comparar os cenários de fevereiro e março.
 
 [Agende uma demonstração](mailto:{{ site.email }}?subject=Demonstra%C3%A7%C3%A3o%20do%20Pedidos%20M%C3%B3veis%20com%20IBS%20e%20CBS){: .cta-demonstracao }
